@@ -1,6 +1,6 @@
 {
-  "version": "0.2.11",
-  "notes": "新增「修正常錯詞」快捷鍵（預設 Ctrl+Alt+F）。修正 Windows 11 24H2 自動更新無法完成的問題。若 0.2.10 按立即更新後無法啟動，請手動安裝一次。",
+  "version": "0.2.12",
+  "notes": "語音辨識改用新的中英混講模型，中文夾英文更準，每句轉寫更快。第一次更新後會在背景下載約 136 MB 的新模型；下載完成前照常用原本的模型轉寫。詞庫裡的詞會優先被辨識。",
   "url": "https://github.com/GsirGinRay/speaknote-releases/releases/latest",
-  "downloadUrl": "https://github.com/GsirGinRay/speaknote-releases/releases/download/v0.2.11/Speaknote_0.2.11_x64-setup.exe"
+  "downloadUrl": "https://github.com/GsirGinRay/speaknote-releases/releases/download/v0.2.12/Speaknote_0.2.12_x64-setup.exe"
 }
