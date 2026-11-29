@@ -1,6 +1,6 @@
 {
-  "version": "0.2.12",
-  "notes": "語音辨識改用新的中英混講模型，中文夾英文更準，每句轉寫更快。第一次更新後會在背景下載約 136 MB 的新模型；下載完成前照常用原本的模型轉寫。詞庫裡的詞會優先被辨識。",
+  "version": "0.2.14",
+  "notes": "電腦版潤飾改為預設本機模型（需安裝 Ollama 並執行 ollama pull qwen3:8b，或到進階開啟雲端）。已匯入手機常用詞庫（會先備份），並移除會誤傷的短置換。語音辨識仍是 X-ASR。",
   "url": "https://github.com/GsirGinRay/speaknote-releases/releases/latest",
-  "downloadUrl": "https://github.com/GsirGinRay/speaknote-releases/releases/download/v0.2.12/Speaknote_0.2.12_x64-setup.exe"
+  "downloadUrl": "https://github.com/GsirGinRay/speaknote-releases/releases/download/v0.2.14/Speaknote_0.2.14_x64-setup.exe"
 }
